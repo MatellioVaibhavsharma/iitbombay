@@ -1,0 +1,17 @@
+1. ER Design, SRS and proposals can be done using the cursor also?
+2. Tavily framework
+3. Cursor also understand the speech to text.
+4. Shadcn/UI, supabase,vercel, langchain
+5. Agentic coding
+6. how to do documentation in cursor. (Cursor 3.5 coding and Cursor 4.0 is good for documentation).
+7. how to build unit testing in current running project.
+8. How to write cursor rules, MCP servers, custom commands (How to reuse historical or other prompts)?
+9. Green highlighted area is prompts in your slides.
+    Prompts:
+    a. in this directory create a basic portfolio page for Vaibhav Sharma codes using html, css and javascript. Add css for layout and design. use javascript for simple interactivity like a buttonclick event. use the profile image. I am pasting and extracting details from my resume to auto-generate content. add a featured projects section with my 3 best projects and brief details of them.
+10. Cursor is not best when using figma designs Am i missing something?
+11. Chat windows can be utilised from previous. how?
+12. For figmas there are two options:
+    a. Download json from figma api and provide it into the directory itself.
+    b. Create & use the MCP server and provide a direct link to the chat window regarding the particular figma design & write down the prompts.
+13.  

@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# Node modules (if you add any in future)
+node_modules/
+package-lock.json
+
+# Environment files
+.env
+.env.local
+
