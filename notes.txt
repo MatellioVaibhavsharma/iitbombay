@@ -1,4 +1,4 @@
-1. ER Design, SRS and proposals can be done using the cursor also?
+1. ER Design, SRS and proposals can be done using the cursor also? To generate BRD we need to provide the transcript of the call into the chatbot.
 2. Tavily framework
 3. Cursor also understand the speech to text.
 4. Shadcn/UI, supabase,vercel, langchain
@@ -14,4 +14,8 @@
 12. For figmas there are two options:
     a. Download json from figma api and provide it into the directory itself.
     b. Create & use the MCP server and provide a direct link to the chat window regarding the particular figma design & write down the prompts.
-13.  
+13. LLM understand JSON better than english. Smaller JSOn files.
+14. What's Wipecoding?
+15. Promt engineering guide for a particular LLM.
+16. You can download line by line documentation also using the cursor.
+
